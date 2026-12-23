@@ -1,0 +1,15 @@
+{
+  "name": "XXX Çekici — İstanbul 7/24 Oto Çekici & Yol Yardım",
+  "short_name": "XXX Çekici",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F4F0",
+  "theme_color": "#16181A",
+  "icons": [
+    {
+      "src": "/images/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
