@@ -76,13 +76,11 @@ body {
   background: var(--bg);
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
-  padding-bottom: 92px;
 }
 
 @media (min-width: 768px) {
   body {
     font-size: 16px;
-    padding-bottom: 0;
   }
 }
 
@@ -205,13 +203,15 @@ ul, ol {
 
 .logo-title {
   font-family: var(--font-display);
-  font-size: 1.32rem;
+  font-size: 1.28rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   line-height: 1;
   color: var(--ink-inv);
   text-transform: uppercase;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .logo-sub {
@@ -441,6 +441,8 @@ ul, ol {
   color: var(--asphalt);
   padding: 2px 10px 3px;
   margin-top: 4px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
 .hero-lead {
@@ -586,15 +588,21 @@ ul, ol {
   color: var(--live-green);
 }
 
-/* Pure, Unobstructed 4:3 Showcase Card (ZERO text overlaid on photo!) */
+/* Pure, Unobstructed 4:3 Showcase Card (ZERO text overlaid on photo, ZERO dark gap!) */
 .showcase-card {
   position: relative;
   background: var(--asphalt);
   border: 2px solid var(--asphalt);
   border-radius: var(--r-sm);
   overflow: hidden;
-  box-shadow: 6px 6px 0 var(--asphalt);
+  box-shadow: 4px 4px 0 var(--asphalt);
   min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .showcase-card {
+    box-shadow: 6px 6px 0 var(--asphalt);
+  }
 }
 
 .showcase-media {
@@ -603,6 +611,16 @@ ul, ol {
   aspect-ratio: 4 / 3;
   background: var(--asphalt-2);
   overflow: hidden;
+}
+
+.showcase-media picture,
+.service-thumb picture,
+.blog-thumb picture,
+.why-visual-img picture,
+.gallery-item picture {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .showcase-media img {
@@ -615,22 +633,32 @@ ul, ol {
 .showcase-footer {
   background: var(--asphalt);
   color: #FFFFFF;
-  padding: 10px 14px;
+  padding: 10px 12px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 6px 12px;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
+  font-size: 0.68rem;
+  line-height: 1.35;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   border-top: 2px solid var(--amber);
+}
+
+@media (min-width: 768px) {
+  .showcase-footer {
+    padding: 11px 14px;
+    font-size: 0.72rem;
+  }
 }
 
 .showcase-footer span {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  white-space: nowrap;
 }
 
 .showcase-footer svg {
@@ -2111,7 +2139,13 @@ ul, ol {
 .footer-bottom {
   background: var(--footer-deep);
   border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 16px 0;
+  padding: 16px 0 96px;
+}
+
+@media (min-width: 768px) {
+  .footer-bottom {
+    padding: 16px 0;
+  }
 }
 
 .footer-bottom-inner {

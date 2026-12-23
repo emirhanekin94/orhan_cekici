@@ -109,7 +109,7 @@ module.exports = [
   },
   {
     slug: 'kurucesme-arnavutkoy',
-    name: 'Kuruçeşme & Arnavutköy Sahil',
+    name: 'Kuruçeşme & Arnavutköy',
     side: 'Avrupa Yakası',
     featured: false,
     eta: '10–15 Dk',

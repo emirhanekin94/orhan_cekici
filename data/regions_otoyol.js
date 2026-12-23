@@ -93,7 +93,7 @@ module.exports = [
   },
   {
     slug: 'bogaz-kopruleri',
-    name: 'Boğaz Köprüleri (15 Temmuz · FSM · YSS)',
+    name: 'Boğaz Köprüleri',
     side: 'Otoyol & Ana Arter',
     featured: false,
     eta: '10–15 Dk',

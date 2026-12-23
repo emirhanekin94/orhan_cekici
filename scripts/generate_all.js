@@ -519,7 +519,7 @@ function generateRegions() {
     title: `İstanbul Hizmet Bölgeleri (39 İlçe & Semt) | ${BUSINESS.brandName}`,
     description: `İstanbul Anadolu ve Avrupa Yakası 39 ilçe, TEM, E-5, Kuzey Marmara Otoyolu ve havalimanlarında 7/24 oto çekici ve yol yardım bölgelerimiz.`,
     canonical: `${SITE_URL}/bolgeler/`,
-    heroBase: 'saha-otoyol',
+    heroBase: 'saha-bmw-gunbatimi',
     schemaObj: { '@context': 'https://schema.org', '@graph': [P.breadcrumbSchema(indexBc), P.faqSchema(indexFaqs)] }
   })}
 ${P.renderHeader('regions')}
@@ -541,8 +541,8 @@ ${P.renderHeader('regions')}
         </div>
       </div>
       <div class="showcase-card">
-        <div class="showcase-media">${P.renderPicture('saha-otoyol', 'İstanbul otoyollarında 7/24 nöbetçi çekici filosu', { eager: true })}</div>
-        <div class="showcase-footer"><span>${P.ICONS.truck} İstanbul Geneli Nöbetçi Filo</span><span>39 İlçe · 7/24 Aktif</span></div>
+        <div class="showcase-media">${P.renderPicture('saha-bmw-gunbatimi', 'İstanbul otoyollarında 7/24 nöbetçi çekici filosu', { eager: true })}</div>
+        <div class="showcase-footer"><span>${P.ICONS.truck} İstanbul Nöbetçi Filo</span><span>${regions.length} Bölge · 7/24</span></div>
       </div>
     </div>
   </section>
